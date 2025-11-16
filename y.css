@@ -1,0 +1,209 @@
+*,
+html{
+    margin:0%
+    
+}
+/* *** KODE PENTING! Hapus margin dan padding bawaan browser *** */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* *** Atur elemen header atau navbar Anda *** */
+.header-container { /* Ganti '.header-container' dengan class/ID elemen biru Anda */
+    width: 100%; /* Pastikan lebarnya 100% dari body */
+    background-color: #79B8D5; /* Gunakan kode warna biru muda yang sesuai */
+    box-sizing: border-box; /* Opsional: Memastikan padding tidak menambah lebar */
+}
+body{
+    display: grid;
+    place-items: center;
+    height: 10vh;
+    background-image: url("re.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color:rgb(78, 173, 255)
+    font-size: 2em;
+    
+}
+
+.container-navbar{ 
+    background-color: rgb(0, 0, 0);
+}
+/* Styling untuk link logo secara keseluruhan */
+.logo-link {
+    display: flex; /* Untuk menata elemen anak (gambar dan teks) */
+    align-items: center; /* Menyelaraskan vertikal di tengah */
+    text-decoration: none; /* Menghilangkan garis bawah pada link */
+    
+    /* Mengatur posisi */
+    position: absolute; /* Memungkinkan penempatan yang tepat */
+    top: 30px; /* Jarak dari atas */
+    left: 100px; /* Jarak dari kiri */
+    z-index: 1000; /* Memastikan logo berada di atas elemen lain */
+}
+
+/* Styling untuk gambar logo */
+.logo-img {
+    height: 40px; /* Atur tinggi gambar (contoh: 50px) */
+    width: auto; /* Mempertahankan rasio aspek */
+    margin-right: 10px; /* Jarak antara gambar dan teks di sebelahnya */
+}
+
+/* Styling untuk teks di bawah logo (jika ada) */
+.logo-text {
+    color: #333; /* Warna teks (sesuaikan) */
+    font-size: 1.2em; /* Ukuran teks (sesuaikan) */
+    font-weight: bold;
+}
+.logo-link {
+    /* ... properti lain ... */
+    position: fixed; /* Logo akan tetap di posisi ini meskipun di-scroll */
+    top: 20px;
+    left: 20px;
+    /* ... properti lain ... */
+}
+/* Pastikan elemen navbar memiliki lebar 100% */
+.navbar {
+    width: 100%; /* Menjamin elemen memenuhi seluruh lebar viewport */
+    background-color: #40E0D0; /* Warna biru muda yang Anda gunakan (contoh) */
+    /* Tambahkan properti lain yang sudah ada, misalnya: */
+    padding: 10px 0; /* Padding atas dan bawah */
+    margin: 0; /* Penting: Hapus margin default jika ada */
+}
+
+/* Penting: Setel margin dan padding pada body ke 0 */
+body {
+    margin: 0;
+    padding: 0;
+}
+.container-bar {
+    background-color: #40a3e0;
+    width: 100%;
+    height: 100px;
+
+
+}
+.ul-navbar{
+ justify-content:center;
+ height: 100px;
+ display: flex;
+ align-items:center;
+
+}
+
+.li-navbar {
+ list-style-type: none;
+ padding: 20px;
+ margin: 5px;
+ color: rgb(0, 0, 0);
+ font-size: 20px;
+}
+.li-navbar:hover {
+    background-color: rgb(208, 249, 1);
+    transition: .5s ease-in-out;
+    transition-delay: .3s;
+    border-radius: 8px;
+}
+
+
+
+.a-navbar {
+    color: #ffffff;
+    text-decoration: none;
+}
+.footer-copyright {
+    /* Membuat elemen memenuhi lebar layar */
+    width: 30%; 
+    display: grid;
+    place-items: center;
+    height: 10vh;
+    
+    /* Mengatur teks menjadi rata tengah */
+    text-align: center; 
+    position: absolute;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+    
+    /* Mengatur posisi di bagian bawah (opsional, tergantung struktur Anda) */
+    position: absolute; 
+    bottom: 0; /* Posisikan di paling bawah */
+    
+    /* Jaga-jaga agar teks tidak menempel di tepi bawah */
+    padding-bottom: 0px; 
+    
+    /* Atur warna dan ukuran teks (opsional) */
+     
+    font-size: 0.9em;
+}
+
+/* css untuk kelas online */
+.jadwal-container {
+    /* Batasi lebar kontainer agar tidak terlalu lebar */
+    width: 80%;
+    max-width: 900px;
+    
+    /* PROPERTI KUNCI: Membuat blok kontainer rata tengah */
+    margin: 0 auto; 
+    
+    padding-top: 50px; /* Jarak dari atas */
+}
+
+/* --- 3. Judul dan Subjudul --- */
+h1, h2 {
+    /* PROPERTI KUNCI: Membuat teks Judul/Subjudul rata tengah */
+    text-align: center; 
+    color: white; 
+    /* Tambahkan bayangan teks agar lebih terlihat di atas gambar */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); 
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* --- 4. Tata Letak Baris Jadwal (Flexbox) --- */
+.jadwal-row {
+    display: flex; 
+    gap: 15px; 
+    margin-bottom: 15px;
+    align-items: center; 
+    justify-content: center; /* PROPERTI KUNCI: Memusatkan item di dalam row */
+}
+
+/* --- 5. Styling Box Hari --- */
+.hari-box {
+    width: 150px; 
+    padding: 15px 20px;
+    background-color:#40a3e0; /* Abu-abu dengan sedikit transparansi */
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px; 
+    font-size: 18px;
+    box-shadow: 0 4px 8px white; /* Tambahkan bayangan untuk efek timbul */
+}
+
+/* --- 6. Styling Box Mata Kuliah --- */
+.matkul-box {
+    width: 400px; /* Atur lebar agar tidak terlalu panjang */
+    padding: 15px 20px;
+    background-color: #40a3e0; /* Abu-abu lebih gelap, transparan */
+    color: white;
+    font-size: 18px;
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px white;
+}
+
+/* Styling untuk baris Rabu (yang terlihat lebih gelap) */
+.dark-matkul {
+    background-color: #40a3e0; /* Abu-abu sangat gelap, sedikit kurang transparan */
+}
+
+     
